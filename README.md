@@ -40,7 +40,7 @@ All setups and security tests were performed inside an isolated virtual machine 
 
 ---
 
-## Project Structure
+## Repository Structure
 
 ```text
 Linux-Enterprise-Access-Management/
@@ -48,10 +48,12 @@ Linux-Enterprise-Access-Management/
 ├── README.md
 │
 └── Screenshots/
-    ├── users-and-groups.png
-    ├── folder-permissions-acls.png
-    ├── access-control-testing.png
-    └── sudo-delegation.png
+    ├── 01-users-groups-and-permissions.png
+    ├── 02-access-control-testing-alice.png
+    ├── 03-access-control-testing-bob.png
+    ├── 04-sudo-delegation-config.png
+    ├── 05-sudo-delegation-verify.png
+    └── 06-sudo-delegation-testing.png
 ```
 
 ---
