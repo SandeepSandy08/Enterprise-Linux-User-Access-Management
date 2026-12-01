@@ -51,9 +51,9 @@ Linux-Enterprise-Access-Management/
     ├── 01-users-groups-and-permissions.png
     ├── 02-access-control-testing-alice.png
     ├── 03-access-control-testing-bob.png
-    ├── 04-sudo-delegation-config.png
-    ├── 05-sudo-delegation-verify.png
-    └── 06-sudo-delegation-testing.png
+    ├── 04-sudo-permissions-config.png
+    ├── 05-sudo-permissions-verify.png
+    └── 06-sudo-permissions-testing.png
 ```
 
 ---
