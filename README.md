@@ -185,10 +185,17 @@ This project was created strictly for educational and defensive learning purpose
 
 ## Author
 
-**[Your Name / Handle]**  
-Cybersecurity Learner | Blue Team & Linux Administration Enthusiast  
+Sandeep Kumar J S
+Aspiring Cybersecurity Professional  
 
 - **GitHub:** [://github.com](https://://github.com)
 - **LinkedIn:** [://linkedin.com](https://://linkedin.com)
 
 ---
+
+---
+
+## License
+
+This project is developed for educational and internship purposes.
+
