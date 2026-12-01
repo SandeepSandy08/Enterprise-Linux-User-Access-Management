@@ -190,8 +190,7 @@ This project was created strictly for educational and defensive learning purpose
 Sandeep Kumar J S
 Aspiring Cybersecurity Professional  
 
-- **GitHub:** [://github.com](https://://github.com)
-- **LinkedIn:** [://linkedin.com](https://://linkedin.com)
+- **LinkedIn:** [linkedin.com/in/sandeep-kumar-j-s-846a4623a](https://www.linkedin.com/in/sandeep-kumar-j-s-846a4623a)
 
 ---
 
