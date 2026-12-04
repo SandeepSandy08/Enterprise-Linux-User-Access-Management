@@ -1,4 +1,4 @@
-# Enterprise Linux User & Access Management Lab (RBAC & ACLs)
+# Enterprise-Linux-User-Access-Management
 
 A hands-on Kali Linux lab demonstrating user and group management, folder permissions, Access Control Lists (ACLs), and limited `sudo` access using the Principle of Least Privilege.
 
